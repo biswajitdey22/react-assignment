@@ -1,6 +1,6 @@
 # ⚛️ React Applications Suite
 
-A curated collection of 7 modern, production-grade React web applications built with **React**, **Vite**, and **Modern CSS**. Each project demonstrates core frontend engineering fundamentals ranging from component composition and state management to asynchronous data workflows, complex shopping carts, multi-page client-side routing, and JWT authentication guards.
+A curated collection of 13 modern, production-grade React web applications built with **React**, **Vite**, **Redux Toolkit**, **Material UI**, **Recharts**, and **Modern CSS**. Each project demonstrates core frontend engineering fundamentals ranging from component composition and state management to REST CRUD APIs, debounced third-party API search, analytics dashboards, shopping carts, multi-page client-side routing, JWT authentication guards, and normalized Redux Toolkit stores.
 
 ---
 
@@ -15,22 +15,29 @@ A curated collection of 7 modern, production-grade React web applications built 
 | **05** | [**ProKick FC Football Store**](./assignment5-cart/) | `useReducer`, Context API, Global Cart State | Full-featured football apparel store featuring authentic cleats, jerseys, animated slide-out cart, live discount coupons, and checkout calculations. |
 | **06** | [**TaskFlow Pro (Task Manager)**](./assignment6-taskmanager/) | Client-Side Routing (`react-router-dom`), URL Params, Filtering | Productive task tracker with Academic/Personal categorization, priority matrix, lifecycle progression, and customizable target due dates. |
 | **07** | [**AuthShield Enterprise Manager**](./assignment7-auth/) | Authentication Guards, JWT Simulation, Protected Routes | Enterprise-grade task system featuring simulated JWT tokens, session persistence, password strength analyzer, and secure route protection. |
+| **08** | [**FinPulse Expense Tracker**](./assignment8-expensetracker/) | Controlled Forms, Recharts (Pie/Bar/Line), CSV Export | Responsive income & expense tracker with monthly summaries, category filters, 3 interactive Recharts charts, CSV export, and `localStorage` persistence. |
+| **09** | [**ChroniclePress CRUD Blog**](./assignment9-blog/) | REST API CRUD, Axios, JSON Server (`db.json`) | Multimedia blog platform supporting text (strict 1000-word limit), images, and videos with live keyword search and full loading/error/empty handling. |
+| **10** | [**CineScope Movie Explorer**](./assignment10-movies/) | OMDb API, Debouncing, Request Cancellation & Cache | Optimized movie & series search engine using live OMDb API, 450ms debounced queries, `AbortController`, pagination, full ratings/details modal, and persisted favorites. |
+| **11** | [**OrderPulse OMS Dashboard**](./assignment11-dashboard/) | Material UI, Recharts, Dashboard Analytics & Tables | Order Management System analytics dashboard featuring Revenue, Sales, Orders, Customers, and Recent Orders widgets, Line/Pie charts, colored status badges, and Date Range/Category/Status filters. |
+| **12** | [**NovaMart RTK E-Commerce**](./assignment12-ecommerce/) | Redux Toolkit, `createEntityAdapter`, `createAsyncThunk`, Selectors | Full Redux Toolkit store powered by Fake Store REST API, normalized entities, memoized `createSelector` cart totals & filters, custom logging/persistence middleware, protected checkout workflow, order history, and Vitest unit tests. |
+| **13** | [**AttendPulse Student Attendance ERP**](./assignment13-attendance/) | Redux Toolkit Multiple Slices, Memoized Selectors, Recharts, CSV | Centralized student & attendance ERP supporting `P`/`A`/`L`/`PL`/`E` marking, composite-key duplicate prevention, configurable `<45%` shortage alerts, daily & monthly reports, Recharts charts, CSV export, and Vitest unit tests. |
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
 - **Core**: React 18+ / 19
-- **Build Tooling**: Vite (lightning-fast HMR and optimized asset bundling)
-- **State Management**: React Hooks (`useState`, `useEffect`, `useReducer`, `useMemo`, `useCallback`) & React Context API
-- **Routing**: React Router (`createBrowserRouter` / `Routes`, dynamic `:id` params)
-- **Styling**: Vanilla Modern CSS (CSS Variables, Glassmorphism, Responsive Grid/Flexbox, Dark Mode Palette)
+- **Build Tooling & Testing**: Vite & Vitest
+- **State Management**: Redux Toolkit (`configureStore`, `createSlice`, `createAsyncThunk`, `createEntityAdapter`, `createSelector`, Custom Middleware), React Hooks & Context API
+- **UI & Visualization**: Material UI (`@mui/material`), Recharts, Vanilla Modern CSS (CSS Variables, Glassmorphism, Responsive Grid/Flexbox)
+- **Networking & APIs**: Fetch API, Axios, JSON Server (`db.json`), OpenWeatherMap API, OMDb API, Fake Store REST API
+- **Routing**: React Router (`Routes`, dynamic `:id` params, Protected Route guards)
 
 ---
 
 ## 💻 Getting Started
 
-Each application is completely independent with its own isolated dependencies and build configuration.
+Each application is completely independent with its own isolated dependencies and dedicated dev server port (`5174`–`5186`).
 
 ### 1. Clone the repository
 ```bash
@@ -42,20 +49,37 @@ cd react-assignment
 Navigate into any assignment directory, install its dependencies, and start the development server:
 
 ```bash
-# Example: Run the ProKick FC Football Store (Assignment 5)
-cd assignment5-cart
+# Assignment 8: FinPulse Expense Tracker (Port 5181)
+cd assignment8-expensetracker
 npm install
 npm run dev
 
-# Example: Run TaskFlow Pro (Assignment 6)
-cd ../assignment6-taskmanager
+# Assignment 9: ChroniclePress CRUD Blog (JSON Server on 3001 + Vite on 5182)
+cd ../assignment9-blog
 npm install
 npm run dev
 
-# Example: Run AuthShield Task Manager (Assignment 7)
-cd ../assignment7-auth
+# Assignment 10: CineScope OMDb Movie Search (Backend Proxy 3003 + Vite 5183)
+cd ../assignment10-movies
 npm install
 npm run dev
+
+# Assignment 11: OrderPulse MUI & Recharts Dashboard (Port 5184)
+cd ../assignment11-dashboard
+npm install
+npm run dev
+
+# Assignment 12: NovaMart Redux Toolkit E-Commerce (Port 5185)
+cd ../assignment12-ecommerce
+npm install
+npm run dev
+npm test
+
+# Assignment 13: AttendPulse Student Attendance System (JSON Server 3002 + Vite 5186)
+cd ../assignment13-attendance
+npm install
+npm run dev
+npm test
 ```
 
 ### 3. Build for Production
@@ -70,13 +94,19 @@ npm run build
 
 ```
 react-assignment/
-├── assignment1-portfolio/      # Personal Developer Portfolio
-├── assignment2-students/       # Student Directory & Filtering
-├── assignment3-employee/       # Employee Management Directory
-├── assignment4-weather/        # Dynamic Weather & Forecast App
-├── assignment5-cart/           # ProKick FC Football Gear E-Commerce
-├── assignment6-taskmanager/    # Multi-page TaskFlow Pro System
-├── assignment7-auth/           # AuthShield with JWT Protected Routes
-├── .gitignore                  # Global exclusion for dependencies and build artifacts
-└── README.md                   # Repository documentation
+├── assignment1-portfolio/       # Personal Developer Portfolio
+├── assignment2-students/        # Student Directory & Filtering
+├── assignment3-employee/        # Employee Management Directory
+├── assignment4-weather/         # Dynamic Weather & Forecast App
+├── assignment5-cart/            # ProKick FC Football Gear E-Commerce
+├── assignment6-taskmanager/     # Multi-page TaskFlow Pro System
+├── assignment7-auth/            # AuthShield with JWT Protected Routes
+├── assignment8-expensetracker/  # FinPulse Expense Tracker & Recharts SPA
+├── assignment9-blog/            # ChroniclePress CRUD Blog (Axios + JSON Server)
+├── assignment10-movies/         # CineScope OMDb Debounced Movie Explorer
+├── assignment11-dashboard/      # OrderPulse Analytics Dashboard (MUI + Recharts)
+├── assignment12-ecommerce/      # NovaMart Redux Toolkit E-Commerce Store
+├── assignment13-attendance/     # AttendPulse Redux Toolkit Student Attendance ERP
+├── .gitignore                   # Global exclusion for dependencies and build artifacts
+└── README.md                    # Repository documentation
 ```
