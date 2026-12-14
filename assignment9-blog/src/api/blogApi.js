@@ -1,7 +1,8 @@
 import axios from 'axios';
 
 export const API_BASE_URL =
-  import.meta.env.VITE_BLOG_API_URL || 'http://localhost:3001';
+  import.meta.env.VITE_BLOG_API_URL ||
+  (import.meta.env.PROD ? '/api' : 'http://localhost:3001');
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,

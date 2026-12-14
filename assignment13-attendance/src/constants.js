@@ -1,5 +1,6 @@
 export const API_BASE_URL =
-  import.meta.env.VITE_ATTENDANCE_API_URL || 'http://localhost:3002';
+  import.meta.env.VITE_ATTENDANCE_API_URL ||
+  (import.meta.env.PROD ? '/api' : 'http://localhost:3002');
 
 export const DEPARTMENTS = [
   'BCA',

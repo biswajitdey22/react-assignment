@@ -15,12 +15,23 @@ A curated collection of 13 modern, production-grade React web applications built
 | **05** | [**ProKick FC Football Store**](./assignment5-cart/) | `useReducer`, Context API, Global Cart State | Full-featured football apparel store featuring authentic cleats, jerseys, animated slide-out cart, live discount coupons, and checkout calculations. |
 | **06** | [**TaskFlow Pro (Task Manager)**](./assignment6-taskmanager/) | Client-Side Routing (`react-router-dom`), URL Params, Filtering | Productive task tracker with Academic/Personal categorization, priority matrix, lifecycle progression, and customizable target due dates. |
 | **07** | [**AuthShield Enterprise Manager**](./assignment7-auth/) | Authentication Guards, JWT Simulation, Protected Routes | Enterprise-grade task system featuring simulated JWT tokens, session persistence, password strength analyzer, and secure route protection. |
-| **08** | [**FinPulse Expense Tracker**](./assignment8-expensetracker/) | Controlled Forms, Recharts (Pie/Bar/Line), CSV Export | Responsive income & expense tracker with monthly summaries, category filters, 3 interactive Recharts charts, CSV export, and `localStorage` persistence. |
-| **09** | [**ChroniclePress CRUD Blog**](./assignment9-blog/) | REST API CRUD, Axios, JSON Server (`db.json`) | Multimedia blog platform supporting text (strict 1000-word limit), images, and videos with live keyword search and full loading/error/empty handling. |
-| **10** | [**CineScope Movie Explorer**](./assignment10-movies/) | OMDb API, Debouncing, Request Cancellation & Cache | Optimized movie & series search engine using live OMDb API, 450ms debounced queries, `AbortController`, pagination, full ratings/details modal, and persisted favorites. |
-| **11** | [**OrderPulse OMS Dashboard**](./assignment11-dashboard/) | Material UI, Recharts, Dashboard Analytics & Tables | Order Management System analytics dashboard featuring Revenue, Sales, Orders, Customers, and Recent Orders widgets, Line/Pie charts, colored status badges, and Date Range/Category/Status filters. |
-| **12** | [**NovaMart RTK E-Commerce**](./assignment12-ecommerce/) | Redux Toolkit, `createEntityAdapter`, `createAsyncThunk`, Selectors | Full Redux Toolkit store powered by Fake Store REST API, normalized entities, memoized `createSelector` cart totals & filters, custom logging/persistence middleware, protected checkout workflow, order history, and Vitest unit tests. |
-| **13** | [**AttendPulse Student Attendance ERP**](./assignment13-attendance/) | Redux Toolkit Multiple Slices, Memoized Selectors, Recharts, CSV | Centralized student & attendance ERP supporting `P`/`A`/`L`/`PL`/`E` marking, composite-key duplicate prevention, configurable `<45%` shortage alerts, daily & monthly reports, Recharts charts, CSV export, and Vitest unit tests. |
+| **08** | [**FinPulse Expense Tracker**](./assignment8-expensetracker/) ([Live](https://assignment8-expensetracker.vercel.app)) | Controlled Forms, Recharts (Pie/Bar/Line), CSV Export | Responsive income & expense tracker with monthly summaries, category filters, 3 interactive Recharts charts, CSV export, and `localStorage` persistence. |
+| **09** | [**ChroniclePress CRUD Blog**](./assignment9-blog/) ([Live](https://assignment9-blog.vercel.app)) | REST API CRUD, Axios, JSON Server (`db.json`) | Multimedia blog platform supporting text (strict 1000-word limit), images, and videos with live keyword search and full loading/error/empty handling. |
+| **10** | [**CineScope Movie Explorer**](./assignment10-movies/) ([Live](https://assignment10-movies.vercel.app)) | OMDb API, Debouncing, Request Cancellation & Cache | Optimized movie & series search engine using live OMDb API via backend proxy, 450ms debounced queries, `AbortController`, pagination, full ratings/details modal, and persisted favorites. |
+| **11** | [**OrderPulse OMS Dashboard**](./assignment11-dashboard/) ([Live](https://assignment11-dashboard.vercel.app)) | Material UI, Recharts, Dashboard Analytics & Tables | Order Management System analytics dashboard featuring Revenue, Sales, Orders, Customers, and Recent Orders widgets, Line/Pie charts, colored status badges, and Date Range/Category/Status filters. |
+| **12** | [**NovaMart RTK E-Commerce**](./assignment12-ecommerce/) ([Live](https://assignment12-ecommerce.vercel.app)) | Redux Toolkit, `createEntityAdapter`, `createAsyncThunk`, Selectors | Full Redux Toolkit store powered by Fake Store REST API, normalized entities, memoized `createSelector` cart totals & filters, custom logging/persistence middleware, protected checkout workflow, order history, and Vitest unit tests. |
+| **13** | [**AttendPulse Student Attendance ERP**](./assignment13-attendance/) ([Live](https://assignment13-attendance.vercel.app)) | Redux Toolkit Multiple Slices, Memoized Selectors, Recharts, CSV | Centralized student & attendance ERP supporting `P`/`A`/`L`/`PL`/`E` marking, composite-key duplicate prevention, configurable `<45%` shortage alerts, daily & monthly reports, Recharts charts, CSV export, and Vitest unit tests. |
+
+---
+
+## 🌐 Live Deployments (Vercel)
+
+- **Assignment 08 — FinPulse Expense Tracker**: https://assignment8-expensetracker.vercel.app
+- **Assignment 09 — ChroniclePress CRUD Blog**: https://assignment9-blog.vercel.app
+- **Assignment 10 — CineScope Movie Explorer**: https://assignment10-movies.vercel.app
+- **Assignment 11 — OrderPulse OMS Dashboard**: https://assignment11-dashboard.vercel.app
+- **Assignment 12 — NovaMart RTK E-Commerce**: https://assignment12-ecommerce.vercel.app
+- **Assignment 13 — AttendPulse Student Attendance ERP**: https://assignment13-attendance.vercel.app
 
 ---
 
